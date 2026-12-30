@@ -1,0 +1,305 @@
+{
+ "key": "F minor",
+ "bpm": 174,
+ "sounds": [
+  {
+   "name": "wrap_on",
+   "files": [
+    "wrap_on_1.mp3",
+    "wrap_on_2.mp3"
+   ],
+   "loop": false,
+   "use": "Courier power on, together with boost_start: the wrap puffs up, plump and squeaky. stereo",
+   "delay": 64,
+   "gain": 0.0
+  },
+  {
+   "name": "wrap_pop",
+   "files": [
+    "wrap_pop_1.mp3",
+    "wrap_pop_2.mp3",
+    "wrap_pop_3.mp3"
+   ],
+   "loop": false,
+   "use": "Courier crashes into something and the wrap takes it: a handful of cushions burst, then a soft rubber bounce. No pain in it. stereo",
+   "gain": 2.0,
+   "duck": [
+    0.75,
+    0.12,
+    0.25
+   ]
+  },
+  {
+   "name": "wrap_end",
+   "files": [
+    "wrap_end.mp3"
+   ],
+   "loop": false,
+   "use": "the wrap runs out unused: three single cells and a breath",
+   "gain": 0.0
+  },
+  {
+   "name": "flick",
+   "files": [
+    "flick_1.mp3",
+    "flick_2.mp3",
+    "flick_3.mp3",
+    "flick_4.mp3"
+   ],
+   "loop": false,
+   "use": "Dart flicks into the next lane: a blade of air, a snap, a short metal ring. mono, pan it from the old lane to the new one, loudest at 40 ms",
+   "mid": 40,
+   "gain": 1.0
+  },
+  {
+   "name": "flick_on",
+   "files": [
+    "flick_on_1.mp3",
+    "flick_on_2.mp3"
+   ],
+   "loop": false,
+   "use": "Dart power on, together with boost_start: two blades set, tense. stereo",
+   "delay": 0,
+   "gain": 0.0
+  },
+  {
+   "name": "lift_on",
+   "files": [
+    "lift_on_1.mp3",
+    "lift_on_2.mp3"
+   ],
+   "loop": false,
+   "use": "Glider leaves the road, together with boost_start: the air cushion bursts out below and a fifth opens upwards. stereo",
+   "delay": 114,
+   "gain": 1.0
+  },
+  {
+   "name": "lift_loop",
+   "files": [
+    "lift_loop.ogg"
+   ],
+   "loop": true,
+   "use": "loop while the Glider flies: a broad cushion of air with a slow beat. stereo",
+   "gain": -2.0,
+   "samples": [
+    144000
+   ]
+  },
+  {
+   "name": "ram_on",
+   "files": [
+    "ram_on_1.mp3",
+    "ram_on_2.mp3"
+   ],
+   "loop": false,
+   "use": "Hauler power on, together with boost_start: two plates drop and lock, a growl. stereo",
+   "delay": 78,
+   "gain": 1.0
+  },
+  {
+   "name": "ram_loop",
+   "files": [
+    "ram_loop.ogg"
+   ],
+   "loop": true,
+   "use": "loop while the ram is on: heavy air shoved aside, low rattle. stereo",
+   "gain": -2.0,
+   "samples": [
+    115200
+   ]
+  },
+  {
+   "name": "ram_hit",
+   "files": [
+    "ram_hit_1.mp3",
+    "ram_hit_2.mp3",
+    "ram_hit_3.mp3"
+   ],
+   "loop": false,
+   "use": "Hauler breaks an obstacle: a deep dry blow, plates tear, parts fly. Powerful, never painful: no falling tone, no broken packet. stereo",
+   "gain": 3.0,
+   "duck": [
+    0.55,
+    0.14,
+    0.3
+   ]
+  },
+  {
+   "name": "fade_on",
+   "files": [
+    "fade_on_1.mp3",
+    "fade_on_2.mp3"
+   ],
+   "loop": false,
+   "use": "Phantom fades, together with boost_start: the body of the sound drops away and a hollow glass chord is left. stereo",
+   "delay": 124,
+   "gain": 0.0
+  },
+  {
+   "name": "fade_loop",
+   "files": [
+    "fade_loop_b.ogg"
+   ],
+   "loop": true,
+   "use": "loop while the Phantom is faded: hollow air, a slow turning comb, the chord far away. stereo",
+   "gain": -2.0,
+   "samples": [
+    192000
+   ]
+  },
+  {
+   "name": "fade_through",
+   "files": [
+    "fade_through_1.mp3",
+    "fade_through_2.mp3",
+    "fade_through_3.mp3"
+   ],
+   "loop": false,
+   "use": "the Phantom passes through an obstacle: a rush turned inside out, cut into slices. stereo, loudest at 120 ms",
+   "mid": 120,
+   "gain": 1.0
+  },
+  {
+   "name": "fade_end",
+   "files": [
+    "fade_end.mp3"
+   ],
+   "loop": false,
+   "use": "the Phantom is solid again: a soft closing click and the low end returns. stereo",
+   "gain": 0.0
+  },
+  {
+   "name": "spring",
+   "files": [
+    "spring_1.mp3",
+    "spring_2.mp3",
+    "spring_3.mp3",
+    "spring_4.mp3"
+   ],
+   "loop": false,
+   "use": "taking a spring: the note. File = place in a chain (1, 2, 3 and more), one step higher each time. stereo",
+   "fixed": true,
+   "gain": 0.0
+  },
+  {
+   "name": "spring_body",
+   "files": [
+    "spring_body_1.mp3",
+    "spring_body_2.mp3",
+    "spring_body_3.mp3",
+    "spring_body_4.mp3"
+   ],
+   "loop": false,
+   "use": "taking a spring: the machine part, with the note. File = zone: 1 heat sink fingers, 2 cable coil, 3 port latch, 4 fan blower",
+   "fixed": true,
+   "gain": 0.0
+  },
+  {
+   "name": "launch",
+   "files": [
+    "launch_1.mp3",
+    "launch_2.mp3"
+   ],
+   "loop": false,
+   "use": "off the big ramp: the road drops away. A blow, a wide breath, the leap of the motif. stereo",
+   "gain": 1.0,
+   "duck": [
+    0.6,
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "name": "air_loop",
+   "files": [
+    "air_loop.ogg"
+   ],
+   "loop": true,
+   "use": "loop in the air: the road is gone, thin wind with a slow swell. stereo",
+   "gain": -1.0,
+   "samples": [
+    144000
+   ]
+  },
+  {
+   "name": "land_soft",
+   "files": [
+    "land_soft_1.mp3",
+    "land_soft_2.mp3",
+    "land_soft_3.mp3",
+    "land_soft_4.mp3"
+   ],
+   "loop": false,
+   "use": "landing after a spring: tyres and springs take it",
+   "gain": 0.0
+  },
+  {
+   "name": "land_hard",
+   "files": [
+    "land_hard_1.mp3",
+    "land_hard_2.mp3",
+    "land_hard_3.mp3"
+   ],
+   "loop": false,
+   "use": "landing after a ramp or a lift-off: heavy, a scuff, dust. stereo",
+   "gain": 0.0,
+   "duck": [
+    0.7,
+    0.08,
+    0.25
+   ]
+  },
+  {
+   "name": "bounce",
+   "files": [
+    "bounce_1.mp3",
+    "bounce_2.mp3",
+    "bounce_3.mp3"
+   ],
+   "loop": false,
+   "use": "small extra hop (Courier after every landing, bounce after a violet lift-off): rubber, one step higher each time",
+   "fixed": true,
+   "gain": 0.0
+  },
+  {
+   "name": "bumper",
+   "files": [
+    "bumper_1.mp3",
+    "bumper_2.mp3",
+    "bumper_3.mp3"
+   ],
+   "loop": false,
+   "use": "a round bumper throws the car one lane over: rubber squash, bright bell, off you go. mono, pan it to the side it throws to",
+   "gain": 2.0,
+   "duck": [
+    0.8,
+    0.08,
+    0.2
+   ]
+  },
+  {
+   "name": "hop_jump",
+   "files": [
+    "hop_jump_1.mp3",
+    "hop_jump_2.mp3",
+    "hop_jump_3.mp3"
+   ],
+   "loop": false,
+   "use": "a hopper jumps to another lane, 75 m ahead: small, quick, a little cheeky. mono, pan it",
+   "gain": 0.0
+  },
+  {
+   "name": "hop_land",
+   "files": [
+    "hop_land_1.mp3",
+    "hop_land_2.mp3",
+    "hop_land_3.mp3"
+   ],
+   "loop": false,
+   "use": "the hopper lands in its lane, 42 m ahead. mono, pan it",
+   "gain": 0.0
+  }
+ ],
+ "mp3Pad": 12000,
+ "sampleRate": 48000
+}

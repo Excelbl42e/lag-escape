@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#101416" />
+    <meta name="description" content="A free 3D race through the inside of a computer, with the lag right behind you. For phone, tablet, computer and controller." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lag Escape" />
+    <meta property="og:title" content="Lag Escape: outrun the lag" />
+    <meta property="og:description" content="A free 3D race through the inside of a computer. Five vehicles, four zones, no download. How far do you get?" />
+    <meta property="og:url" content="https://excelbl42e.github.io/lag-escape/" />
+    <meta property="og:image" content="https://excelbl42e.github.io/lag-escape/brand/social.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The five vehicles of Lag Escape in front of the wall of lag" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="./brand/icon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./brand/app_180.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="preload" href="./fonts/barlow-condensed-latin-800-italic.woff2" as="font" type="font/woff2" crossorigin />
+    <title>Lag Escape</title>
+    <script type="module" crossorigin src="./assets/index-DsHw0_uz.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-ClS_Doxt.css">
+  </head>
+  <body>
+    <div id="app">
+      <section id="loading-screen" class="loading-screen" aria-label="Loading Lag Escape">
+        <img class="loading-logo" src="./brand/logo.svg" alt="Lag Escape" />
+        <div id="loading-progress-track" class="loading-progress-track" role="progressbar" aria-label="Loading the game" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <span id="loading-progress"></span>
+        </div>
+        <p id="loading-label" class="loading-label" role="status">Loading</p>
+        <button id="loading-again" class="loading-again" type="button" hidden>Try again</button>
+        <noscript><p class="loading-label">Lag Escape needs JavaScript.</p></noscript>
+      </section>
+    </div>
+    <script>
+      // For the case that the code of the game does not arrive, or that the browser is too old to read it.
+      addEventListener('error', function (event) {
+        var screen = document.getElementById('loading-screen')
+        if ('started' in screen.dataset || (event.target !== window && event.target.tagName !== 'SCRIPT')) return
+        var again = document.getElementById('loading-again')
+        document.getElementById('loading-label').textContent = 'Could not load the game.'
+        again.hidden = false
+        again.onclick = function () { location.reload() }
+        again.focus()
+        setTimeout(again.onclick, 30000)
+      }, true)
+    </script>
+  </body>
+</html>

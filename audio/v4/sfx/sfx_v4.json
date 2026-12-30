@@ -1,0 +1,184 @@
+{
+ "key": "F minor",
+ "bpm": 174,
+ "sounds": [
+  {
+   "name": "strip",
+   "files": [
+    "strip_1.mp3",
+    "strip_2.mp3",
+    "strip_3.mp3",
+    "strip_4.mp3"
+   ],
+   "loop": false,
+   "use": "a strip on the road pushes the car: a kick, current that shoots upwards, a note. File = strip in a row, one step higher each time. stereo",
+   "fixed": true,
+   "gain": 1.0,
+   "duck": [
+    0.85,
+    0.08,
+    0.22
+   ]
+  },
+  {
+   "name": "bit",
+   "files": [
+    "bit_1.mp3",
+    "bit_2.mp3",
+    "bit_3.mp3",
+    "bit_4.mp3",
+    "bit_5.mp3",
+    "bit_6.mp3",
+    "bit_7.mp3",
+    "bit_8.mp3",
+    "bit_9.mp3",
+    "bit_10.mp3",
+    "bit_11.mp3",
+    "bit_12.mp3"
+   ],
+   "loop": false,
+   "use": "a one or a zero is taken: a tiny glass drop. File = step of the scale, a whole line climbs from the first to the last. mono",
+   "fixed": true,
+   "gain": 5.0
+  },
+  {
+   "name": "line_complete",
+   "files": [
+    "line_complete.mp3"
+   ],
+   "loop": false,
+   "use": "the whole line is taken: the motif in glass, then current flows into the boost bar. stereo",
+   "gain": 1.0
+  },
+  {
+   "name": "door_change",
+   "files": [
+    "door_change_1.mp3",
+    "door_change_2.mp3"
+   ],
+   "loop": false,
+   "use": "the firewall changes its open door, 70 m ahead: three alarm pips, shutters rattle, they lock. mono, pan it to the door that opens",
+   "gain": 0.0,
+   "duck": [
+    0.88,
+    0.1,
+    0.2
+   ]
+  },
+  {
+   "name": "packet_pass",
+   "files": [
+    "packet_pass_1.mp3",
+    "packet_pass_2.mp3",
+    "packet_pass_3.mp3"
+   ],
+   "loop": false,
+   "use": "a data packet rolls past, close: heavy wheels, a bow wave of air, chatter from inside. mono, pan it, loudest at 170 ms",
+   "mid": 170,
+   "gain": 1.0
+  },
+  {
+   "name": "arm_sweep",
+   "files": [
+    "arm_sweep_1.mp3",
+    "arm_sweep_2.mp3",
+    "arm_sweep_3.mp3"
+   ],
+   "loop": false,
+   "use": "an arm swings over the road: motors wind up, it falls into its stop and shakes. mono, pan it to its tower, loudest at 620 ms",
+   "mid": 620,
+   "gain": 0.0
+  },
+  {
+   "name": "alley_complete",
+   "files": [
+    "alley_complete.mp3"
+   ],
+   "loop": false,
+   "use": "every bumper of the alley in one go: the motif on pinball bells, a shine that runs away. stereo",
+   "gain": 1.0,
+   "duck": [
+    0.8,
+    0.2,
+    0.3
+   ]
+  },
+  {
+   "name": "grind_on",
+   "files": [
+    "grind_on_1.mp3",
+    "grind_on_2.mp3"
+   ],
+   "loop": false,
+   "use": "the car drives up a ramp onto a cable: a knock, metal takes the weight, sparks. stereo",
+   "gain": 1.0,
+   "duck": [
+    0.8,
+    0.08,
+    0.25
+   ]
+  },
+  {
+   "name": "grind_loop",
+   "files": [
+    "grind_loop.ogg"
+   ],
+   "loop": true,
+   "use": "loop while the car rides on a cable: steel sings, sparks hiss, the strands purr. stereo",
+   "gain": 3.5,
+   "samples": [
+    115200
+   ]
+  },
+  {
+   "name": "grind_hop",
+   "files": [
+    "grind_hop_1.mp3",
+    "grind_hop_2.mp3",
+    "grind_hop_3.mp3"
+   ],
+   "loop": false,
+   "use": "from one cable to the other: a steel twang lets go, air. mono, pan it from the old to the new one",
+   "mid": 60,
+   "gain": 0.0
+  },
+  {
+   "name": "grind_catch",
+   "files": [
+    "grind_catch_1.mp3",
+    "grind_catch_2.mp3",
+    "grind_catch_3.mp3"
+   ],
+   "loop": false,
+   "use": "the wheels catch the other cable: short, tight, a spray of sparks. mono, pan it",
+   "gain": 0.0
+  },
+  {
+   "name": "clamp_hit",
+   "files": [
+    "clamp_hit_1.mp3",
+    "clamp_hit_2.mp3"
+   ],
+   "loop": false,
+   "use": "a clamp on the cable stops the ride and lets the car slide down: a latch slams, no pain in it. stereo",
+   "gain": 1.0,
+   "duck": [
+    0.75,
+    0.1,
+    0.25
+   ]
+  },
+  {
+   "name": "grind_end",
+   "files": [
+    "grind_end_1.mp3",
+    "grind_end_2.mp3"
+   ],
+   "loop": false,
+   "use": "off the end of the cable, down the ramp: the singing lets go, tyres are back. stereo",
+   "gain": 0.0
+  }
+ ],
+ "mp3Pad": 12000,
+ "sampleRate": 48000
+}

@@ -1,0 +1,163 @@
+{
+ "key": "F minor",
+ "bpm": 174,
+ "barsNote": "garage and results are written at half speed (87 bpm)",
+ "beat": 0.3448275862068966,
+ "bar": 1.3793103448275863,
+ "sampleRate": 48000,
+ "mp3Pad": 12000,
+ "goAfter": 2.0689655172413794,
+ "zoneBars": 32,
+ "files": [
+  {
+   "name": "intro",
+   "file": "intro.ogg",
+   "loop": false,
+   "bars": null,
+   "samples": 124137,
+   "bus": "once",
+   "gain": -4.5,
+   "use": "6 beats up to GO: 3, 2, 1 on beats 0, 2, 4, GO at the end of beat 6"
+  },
+  {
+   "name": "turn",
+   "file": "turn.ogg",
+   "loop": false,
+   "bars": null,
+   "samples": 148965,
+   "bus": "once",
+   "gain": -4.5,
+   "use": "starts 4 beats before the bar line where the zone changes"
+  },
+  {
+   "name": "danger",
+   "file": "danger.ogg",
+   "loop": true,
+   "bars": 16,
+   "samples": 1059310,
+   "bus": "danger",
+   "gain": -4.5,
+   "use": "all zones: gain and brightness follow the lag"
+  },
+  {
+   "name": "boost",
+   "file": "boost_b.ogg",
+   "loop": true,
+   "bars": 8,
+   "samples": 529655,
+   "bus": "boost",
+   "gain": -4.5,
+   "use": "all zones: a second drummer and air while a boost runs, nothing with a pitch"
+  },
+  {
+   "name": "garage_beat",
+   "file": "garage_beat.ogg",
+   "loop": true,
+   "bars": 16,
+   "samples": 2118621,
+   "bus": "garage",
+   "gain": -4.5,
+   "use": "garage: beat"
+  },
+  {
+   "name": "garage_mel",
+   "file": "garage_mel.ogg",
+   "loop": true,
+   "bars": 16,
+   "samples": 2118621,
+   "bus": "garage",
+   "gain": -4.5,
+   "use": "garage: tune"
+  },
+  {
+   "name": "results",
+   "file": "results.ogg",
+   "loop": true,
+   "bars": 8,
+   "samples": 1059310,
+   "bus": "results",
+   "gain": -4.5,
+   "use": "results"
+  },
+  {
+   "name": "z1_drive",
+   "file": "z1_drive.ogg",
+   "loop": true,
+   "bars": 32,
+   "samples": 2118621,
+   "bus": "drive",
+   "gain": -4.5,
+   "use": "zone 1: drums and bass, always on"
+  },
+  {
+   "name": "z1_lead",
+   "file": "z1_lead.ogg",
+   "loop": true,
+   "bars": 32,
+   "samples": 2118621,
+   "bus": "lead",
+   "gain": -4.5,
+   "use": "zone 1: guitars, hook, voice; gain follows speed"
+  },
+  {
+   "name": "z2_drive",
+   "file": "z2_drive.ogg",
+   "loop": true,
+   "bars": 32,
+   "samples": 2118621,
+   "bus": "drive",
+   "gain": -4.5,
+   "use": "zone 2: drums and bass, always on"
+  },
+  {
+   "name": "z2_lead",
+   "file": "z2_lead.ogg",
+   "loop": true,
+   "bars": 32,
+   "samples": 2118621,
+   "bus": "lead",
+   "gain": -4.5,
+   "use": "zone 2: guitars, hook, voice; gain follows speed"
+  },
+  {
+   "name": "z3_drive",
+   "file": "z3_drive.ogg",
+   "loop": true,
+   "bars": 32,
+   "samples": 2118621,
+   "bus": "drive",
+   "gain": -4.5,
+   "use": "zone 3: drums and bass, always on"
+  },
+  {
+   "name": "z3_lead",
+   "file": "z3_lead.ogg",
+   "loop": true,
+   "bars": 32,
+   "samples": 2118621,
+   "bus": "lead",
+   "gain": -4.5,
+   "use": "zone 3: guitars, hook, voice; gain follows speed"
+  },
+  {
+   "name": "z4_drive",
+   "file": "z4_drive.ogg",
+   "loop": true,
+   "bars": 32,
+   "samples": 2118621,
+   "bus": "drive",
+   "gain": -4.5,
+   "use": "zone 4: drums and bass, always on"
+  },
+  {
+   "name": "z4_lead",
+   "file": "z4_lead.ogg",
+   "loop": true,
+   "bars": 32,
+   "samples": 2118621,
+   "bus": "lead",
+   "gain": -4.5,
+   "use": "zone 4: guitars, hook, voice; gain follows speed"
+  }
+ ]
+}

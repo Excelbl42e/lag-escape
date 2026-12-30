@@ -1,0 +1,984 @@
+{
+ "key": "F minor",
+ "bpm": 174,
+ "sounds": [
+  {
+   "name": "engine_courier",
+   "files": [
+    "engine_courier_1.ogg",
+    "engine_courier_2.ogg",
+    "engine_courier_3.ogg",
+    "engine_courier_4.ogg"
+   ],
+   "loop": true,
+   "use": "loops, throttle on, 4 rev bands: diesel van, stout four",
+   "rpm": [
+    900,
+    1500,
+    2400,
+    3600
+   ],
+   "layer": "on",
+   "gain": -1.0,
+   "samples": [
+    115200,
+    115200,
+    115200,
+    115200
+   ]
+  },
+  {
+   "name": "engine_courier_off",
+   "files": [
+    "engine_courier_off_1.ogg",
+    "engine_courier_off_2.ogg"
+   ],
+   "loop": true,
+   "use": "loops, throttle off, 2 rev bands: same engine, darker and uneven",
+   "rpm": [
+    1500,
+    3600
+   ],
+   "layer": "off",
+   "gain": 0.0,
+   "samples": [
+    115200,
+    115200
+   ]
+  },
+  {
+   "name": "engine_dart",
+   "files": [
+    "engine_dart_1.ogg",
+    "engine_dart_2.ogg",
+    "engine_dart_3.ogg",
+    "engine_dart_4.ogg"
+   ],
+   "loop": true,
+   "use": "loops, throttle on, 4 rev bands: light high-revving twin, uneven beat",
+   "rpm": [
+    2200,
+    3900,
+    6500,
+    10200
+   ],
+   "layer": "on",
+   "gain": -1.0,
+   "samples": [
+    115200,
+    115200,
+    115200,
+    115200
+   ]
+  },
+  {
+   "name": "engine_dart_off",
+   "files": [
+    "engine_dart_off_1.ogg",
+    "engine_dart_off_2.ogg"
+   ],
+   "loop": true,
+   "use": "loops, throttle off, 2 rev bands: same engine, darker and uneven",
+   "rpm": [
+    3900,
+    10200
+   ],
+   "layer": "off",
+   "gain": 0.0,
+   "samples": [
+    115200,
+    115200
+   ]
+  },
+  {
+   "name": "engine_hauler",
+   "files": [
+    "engine_hauler_1.ogg",
+    "engine_hauler_2.ogg",
+    "engine_hauler_3.ogg",
+    "engine_hauler_4.ogg"
+   ],
+   "loop": true,
+   "use": "loops, throttle on, 4 rev bands: heavy six cylinder truck diesel",
+   "rpm": [
+    620,
+    950,
+    1450,
+    2100
+   ],
+   "layer": "on",
+   "gain": -1.0,
+   "samples": [
+    115200,
+    115200,
+    115200,
+    115200
+   ]
+  },
+  {
+   "name": "engine_hauler_off",
+   "files": [
+    "engine_hauler_off_1.ogg",
+    "engine_hauler_off_2.ogg"
+   ],
+   "loop": true,
+   "use": "loops, throttle off, 2 rev bands: same engine, darker and uneven",
+   "rpm": [
+    950,
+    2100
+   ],
+   "layer": "off",
+   "gain": 0.0,
+   "samples": [
+    115200,
+    115200
+   ]
+  },
+  {
+   "name": "engine_glider",
+   "files": [
+    "engine_glider_1.ogg",
+    "engine_glider_2.ogg"
+   ],
+   "loop": true,
+   "use": "loops, 2 power bands: soft turbine, two whines that beat, air",
+   "rpm": [
+    1.0,
+    2.0
+   ],
+   "layer": "on",
+   "gain": -1.0,
+   "samples": [
+    144000,
+    144000
+   ]
+  },
+  {
+   "name": "engine_phantom",
+   "files": [
+    "engine_phantom_1.ogg",
+    "engine_phantom_2.ogg"
+   ],
+   "loop": true,
+   "use": "loops, 2 power bands: electric motor, deep hum and gear whine",
+   "rpm": [
+    1.0,
+    2.0
+   ],
+   "layer": "on",
+   "gain": -1.0,
+   "samples": [
+    96000,
+    96000
+   ]
+  },
+  {
+   "name": "engine_start",
+   "files": [
+    "engine_start_1.mp3",
+    "engine_start_2.mp3",
+    "engine_start_3.mp3",
+    "engine_start_4.mp3",
+    "engine_start_5.mp3"
+   ],
+   "loop": false,
+   "use": "vehicle chosen or race intro, one per vehicle in the order Courier, Dart, Glider, Hauler, Phantom",
+   "gain": 0.0
+  },
+  {
+   "name": "pops",
+   "files": [
+    "pops_1.mp3",
+    "pops_2.mp3",
+    "pops_3.mp3",
+    "pops_4.mp3",
+    "pops_5.mp3"
+   ],
+   "loop": false,
+   "use": "lift off after high revs: crackle in the exhaust",
+   "gain": -1.0
+  },
+  {
+   "name": "turbo_whistle",
+   "files": [
+    "turbo_whistle.ogg"
+   ],
+   "loop": true,
+   "use": "loop: turbo spool for Courier and Hauler, own speed, very quiet",
+   "gain": 0.0,
+   "samples": [
+    144000
+   ]
+  },
+  {
+   "name": "turbo_blowoff",
+   "files": [
+    "turbo_blowoff_1.mp3",
+    "turbo_blowoff_2.mp3",
+    "turbo_blowoff_3.mp3"
+   ],
+   "loop": false,
+   "use": "lift or gear change at high turbo speed: valve flutter",
+   "gain": 0.0
+  },
+  {
+   "name": "wind_loop",
+   "files": [
+    "wind_loop.ogg"
+   ],
+   "loop": true,
+   "use": "loop: air rushing past, low part, volume follows speed",
+   "gain": -2.0,
+   "samples": [
+    192000
+   ]
+  },
+  {
+   "name": "wind_high",
+   "files": [
+    "wind_high.ogg"
+   ],
+   "loop": true,
+   "use": "loop: air rushing past, high part, comes in from 60 % speed",
+   "gain": -3.0,
+   "samples": [
+    144000
+   ]
+  },
+  {
+   "name": "pass_small",
+   "files": [
+    "pass_small_1.mp3",
+    "pass_small_2.mp3",
+    "pass_small_3.mp3",
+    "pass_small_4.mp3",
+    "pass_small_5.mp3"
+   ],
+   "loop": false,
+   "use": "pass-by: thin thing close by (pole, bolt, cable). mono, pan it",
+   "mid": 110,
+   "gain": -5.0
+  },
+  {
+   "name": "pass_big",
+   "files": [
+    "pass_big_1.mp3",
+    "pass_big_2.mp3",
+    "pass_big_3.mp3",
+    "pass_big_4.mp3"
+   ],
+   "loop": false,
+   "use": "pass-by: wall of something (capacitor, port block, rack). mono, pan it",
+   "mid": 230,
+   "gain": -5.0
+  },
+  {
+   "name": "pass_gate",
+   "files": [
+    "pass_gate_1.mp3",
+    "pass_gate_2.mp3",
+    "pass_gate_3.mp3"
+   ],
+   "loop": false,
+   "use": "pass-by: under a gate, arch or into a tunnel. stereo",
+   "mid": 260,
+   "gain": -1.0
+  },
+  {
+   "name": "near_miss",
+   "files": [
+    "near_miss_1.mp3",
+    "near_miss_2.mp3",
+    "near_miss_3.mp3",
+    "near_miss_4.mp3"
+   ],
+   "loop": false,
+   "use": "slips past an obstacle: the rush of air, loudest at 110 ms. mono, pan it",
+   "mid": 110,
+   "gain": -1.0
+  },
+  {
+   "name": "near_miss_tick",
+   "files": [
+    "near_miss_tick_1.mp3",
+    "near_miss_tick_2.mp3",
+    "near_miss_tick_3.mp3",
+    "near_miss_tick_4.mp3",
+    "near_miss_tick_5.mp3",
+    "near_miss_tick_6.mp3"
+   ],
+   "loop": false,
+   "use": "near miss counted: glass tick, one step up the scale per miss in a row (1 to 6)",
+   "fixed": true,
+   "gain": 1.0
+  },
+  {
+   "name": "near_miss_break",
+   "files": [
+    "near_miss_break.mp3"
+   ],
+   "loop": false,
+   "use": "streak lost: the last note sinks",
+   "gain": 0.0
+  },
+  {
+   "name": "very_close",
+   "files": [
+    "very_close_1.mp3",
+    "very_close_2.mp3",
+    "very_close_3.mp3"
+   ],
+   "loop": false,
+   "use": "hair-thin miss: harder rush, metal ring, knock. stereo",
+   "mid": 130,
+   "gain": 1.0,
+   "duck": [
+    0.7,
+    0.12,
+    0.25
+   ]
+  },
+  {
+   "name": "tyre_loop",
+   "files": [
+    "tyre_loop.ogg"
+   ],
+   "loop": true,
+   "use": "loop: tyres sliding, volume follows the slide",
+   "gain": -3.0,
+   "samples": [
+    115200
+   ]
+  },
+  {
+   "name": "tyre_squeal",
+   "files": [
+    "tyre_squeal.ogg"
+   ],
+   "loop": true,
+   "use": "loop: tyre squeal, only in hard slides (not for Glider and Phantom)",
+   "gain": 0.0,
+   "samples": [
+    115200
+   ]
+  },
+  {
+   "name": "scrape_loop",
+   "files": [
+    "scrape_loop.ogg"
+   ],
+   "loop": true,
+   "use": "loop: sliding along the rail, sparks",
+   "gain": 0.0,
+   "samples": [
+    115200
+   ]
+  },
+  {
+   "name": "shift_light",
+   "files": [
+    "shift_light_1.mp3",
+    "shift_light_2.mp3",
+    "shift_light_3.mp3",
+    "shift_light_4.mp3",
+    "shift_light_5.mp3"
+   ],
+   "loop": false,
+   "use": "gear change, light car: ignition cut, tick and a small bark",
+   "gain": -2.0
+  },
+  {
+   "name": "shift_heavy",
+   "files": [
+    "shift_heavy_1.mp3",
+    "shift_heavy_2.mp3",
+    "shift_heavy_3.mp3"
+   ],
+   "loop": false,
+   "use": "gear change, truck: clunk, linkage, air release",
+   "gain": 0.0
+  },
+  {
+   "name": "boost_start",
+   "files": [
+    "boost_start_1.mp3",
+    "boost_start_2.mp3",
+    "boost_start_3.mp3"
+   ],
+   "loop": false,
+   "use": "boost pressed: gulp of air, 15 ms of nothing, then the kick. stereo",
+   "gain": 2.0
+  },
+  {
+   "name": "boost_perfect",
+   "files": [
+    "boost_perfect_1.mp3",
+    "boost_perfect_2.mp3"
+   ],
+   "loop": false,
+   "use": "second tap well timed: harder kick at once, clean fifth, sparkle. stereo",
+   "gain": 2.0,
+   "duck": [
+    0.7,
+    0.2,
+    0.3
+   ]
+  },
+  {
+   "name": "boost_shock",
+   "files": [
+    "boost_shock_1.mp3",
+    "boost_shock_2.mp3"
+   ],
+   "loop": false,
+   "use": "full gauge: air sucked in, gap, then a wide blast. stereo",
+   "gain": 2.0,
+   "duck": [
+    0.55,
+    0.35,
+    0.5
+   ],
+   "duckDelay": 0.285
+  },
+  {
+   "name": "boost_loop",
+   "files": [
+    "boost_loop_b.ogg"
+   ],
+   "loop": true,
+   "use": "loop: jet of air while boosting. stereo",
+   "gain": -4.0,
+   "samples": [
+    192000
+   ]
+  },
+  {
+   "name": "boost_end",
+   "files": [
+    "boost_end_b_1.mp3",
+    "boost_end_b_2.mp3"
+   ],
+   "loop": false,
+   "use": "boost runs out: one soft breath out. stereo",
+   "gain": 0.0
+  },
+  {
+   "name": "boost_ready",
+   "files": [
+    "boost_ready.mp3"
+   ],
+   "loop": false,
+   "use": "gauge reaches a usable level: two ticks and a step up a fourth",
+   "gain": 0.0
+  },
+  {
+   "name": "boost_denied",
+   "files": [
+    "boost_denied_1.mp3",
+    "boost_denied_2.mp3"
+   ],
+   "loop": false,
+   "use": "boost pressed when empty: dry click and a cough",
+   "gain": 0.0
+  },
+  {
+   "name": "boost_window",
+   "files": [
+    "boost_window.mp3"
+   ],
+   "loop": false,
+   "use": "the moment for the second tap opens: one quiet tick",
+   "gain": 0.0
+  },
+  {
+   "name": "streak_full",
+   "files": [
+    "streak_full.mp3"
+   ],
+   "loop": false,
+   "use": "five near misses in a row: five quick notes, one per packet that flies to the bar, then the bar hums. stereo",
+   "gain": 1.0,
+   "duck": [
+    0.75,
+    0.3,
+    0.3
+   ]
+  },
+  {
+   "name": "both_sides",
+   "files": [
+    "both_sides_1.mp3",
+    "both_sides_2.mp3"
+   ],
+   "loop": false,
+   "use": "through the gap between two obstacles: the rush in both ears and an accent, loudest at 110 ms. stereo",
+   "mid": 110,
+   "gain": 0.0
+  },
+  {
+   "name": "hit_glass",
+   "files": [
+    "hit_glass_1.mp3",
+    "hit_glass_2.mp3",
+    "hit_glass_3.mp3"
+   ],
+   "loop": false,
+   "use": "an obstacle breaks in a violet boost: bright shards, no harm done. stereo",
+   "gain": 1.0,
+   "duck": [
+    0.85,
+    0.1,
+    0.2
+   ]
+  },
+  {
+   "name": "lag_jump",
+   "files": [
+    "lag_jump_1.mp3",
+    "lag_jump_2.mp3"
+   ],
+   "loop": false,
+   "use": "after a crash the lag lunges closer: a short surge that stops hard. stereo",
+   "gain": 1.0
+  },
+  {
+   "name": "wall_bump",
+   "files": [
+    "wall_bump_1.mp3",
+    "wall_bump_2.mp3",
+    "wall_bump_3.mp3",
+    "wall_bump_4.mp3",
+    "wall_bump_5.mp3"
+   ],
+   "loop": false,
+   "use": "hits the rail: knock, panel ring, scuff",
+   "gain": 0.0
+  },
+  {
+   "name": "hit",
+   "files": [
+    "hit_1.mp3",
+    "hit_2.mp3",
+    "hit_3.mp3"
+   ],
+   "loop": false,
+   "use": "crash that leaves the lag far behind (more than 17 m): crack, body, crunch, a packet tone that repeats and breaks. stereo",
+   "gain": 3.0,
+   "duck": [
+    0.4,
+    0.25,
+    0.5
+   ]
+  },
+  {
+   "name": "hit_second",
+   "files": [
+    "hit_second_1.mp3",
+    "hit_second_2.mp3",
+    "hit_second_3.mp3"
+   ],
+   "loop": false,
+   "use": "crash that leaves the lag 8.5 to 17 m behind: heavier, with a crushed layer. stereo",
+   "gain": 3.0,
+   "duck": [
+    0.35,
+    0.3,
+    0.6
+   ]
+  },
+  {
+   "name": "hit_last",
+   "files": [
+    "hit_last_1.mp3",
+    "hit_last_2.mp3"
+   ],
+   "loop": false,
+   "use": "crash that leaves the lag closer than 8.5 m: the longest and lowest. stereo",
+   "gain": 3.0,
+   "duck": [
+    0.25,
+    0.35,
+    0.6
+   ]
+  },
+  {
+   "name": "debris",
+   "files": [
+    "debris_b_1.mp3",
+    "debris_b_2.mp3",
+    "debris_b_3.mp3",
+    "debris_b_4.mp3"
+   ],
+   "loop": false,
+   "use": "after a crash: a few broken parts fall and bounce, each one can be heard. stereo",
+   "gain": -1.0
+  },
+  {
+   "name": "lag_far",
+   "files": [
+    "lag_far.ogg"
+   ],
+   "loop": true,
+   "use": "loop, 4 bars at 174 BPM: the lag far behind, slow rumble. stereo",
+   "gain": 0.0,
+   "samples": [
+    264828
+   ]
+  },
+  {
+   "name": "lag_mid",
+   "files": [
+    "lag_mid.ogg"
+   ],
+   "loop": true,
+   "use": "loop, 4 bars: the lag in the mirror, a growling vowel that pulses in 8ths",
+   "gain": 0.0,
+   "samples": [
+    264828
+   ]
+  },
+  {
+   "name": "lag_near",
+   "files": [
+    "lag_near_b.ogg"
+   ],
+   "loop": true,
+   "use": "loop, 4 bars: the lag at your bumper, a storm that swells with the beat, one far sour voice",
+   "gain": -4.0,
+   "samples": [
+    264828
+   ]
+  },
+  {
+   "name": "lag_stutter",
+   "files": [
+    "lag_stutter_b_1.mp3",
+    "lag_stutter_b_2.mp3",
+    "lag_stutter_b_3.mp3",
+    "lag_stutter_b_4.mp3",
+    "lag_stutter_b_5.mp3",
+    "lag_stutter_b_6.mp3"
+   ],
+   "loop": false,
+   "use": "the picture freezes: a piece of sound repeats after 87 and 43 ms and stops",
+   "gain": -1.0,
+   "duck": [
+    0.15,
+    0.06,
+    0.02
+   ]
+  },
+  {
+   "name": "lag_warn",
+   "files": [
+    "lag_warn_1.mp3",
+    "lag_warn_2.mp3"
+   ],
+   "loop": false,
+   "use": "the lag is close: a voice-like call leaps a fourth, then freezes and is cut dead",
+   "gain": 1.0,
+   "duck": [
+    0.65,
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "name": "lag_relief",
+   "files": [
+    "lag_relief_1.mp3",
+    "lag_relief_2.mp3"
+   ],
+   "loop": false,
+   "use": "you got away: falling air and a clean fifth. stereo",
+   "gain": 3.0
+  },
+  {
+   "name": "game_over",
+   "files": [
+    "game_over.mp3"
+   ],
+   "loop": false,
+   "use": "caught: a deep hit, everything winds down to a stop, the last piece repeats and dies. stereo. Play after 150 ms of silence",
+   "gain": 2.0
+  },
+  {
+   "name": "last_life_loop",
+   "files": [
+    "last_life_loop.ogg"
+   ],
+   "loop": true,
+   "use": "loop, 2 bars: heartbeat while the lag is closer than 6 m",
+   "gain": -2.0,
+   "samples": [
+    132414
+   ]
+  },
+  {
+   "name": "countdown",
+   "files": [
+    "countdown_1.mp3",
+    "countdown_2.mp3",
+    "countdown_3.mp3"
+   ],
+   "loop": false,
+   "use": "3, 2, 1: the two knocks of the motif, same note C, each one brighter (file 1 = \"3\", file 3 = \"1\")",
+   "fixed": true,
+   "gain": 0.0
+  },
+  {
+   "name": "go",
+   "files": [
+    "go.mp3"
+   ],
+   "loop": false,
+   "use": "GO: the leap to F, with a hit and an air burst. stereo",
+   "gain": 0.0,
+   "duck": [
+    0.8,
+    0.15,
+    0.3
+   ]
+  },
+  {
+   "name": "start_whoosh",
+   "files": [
+    "start_whoosh.mp3"
+   ],
+   "loop": false,
+   "use": "with GO: the air pulls past both sides. stereo",
+   "gain": 1.0
+  },
+  {
+   "name": "gate",
+   "files": [
+    "gate_1.mp3",
+    "gate_2.mp3",
+    "gate_3.mp3",
+    "gate_4.mp3"
+   ],
+   "loop": false,
+   "use": "through a zone gate: rush of air and an open fifth, with the note of the new zone on top (1 board, 2 tunnel, 3 switch, 4 rack). stereo",
+   "fixed": true,
+   "gain": 1.0
+  },
+  {
+   "name": "milestone",
+   "files": [
+    "milestone_1.mp3",
+    "milestone_2.mp3",
+    "milestone_3.mp3",
+    "milestone_4.mp3",
+    "milestone_5.mp3",
+    "milestone_6.mp3"
+   ],
+   "loop": false,
+   "use": "every 1000 blocks: two chimes a fifth apart, one step higher each time. stereo",
+   "fixed": true,
+   "gain": 0.0
+  },
+  {
+   "name": "amb_board",
+   "files": [
+    "amb_board.ogg"
+   ],
+   "loop": true,
+   "use": "loop: motherboard, mains hum and coil ticks. stereo",
+   "gain": 0.0,
+   "samples": [
+    384000
+   ]
+  },
+  {
+   "name": "amb_tunnel",
+   "files": [
+    "amb_tunnel.ogg"
+   ],
+   "loop": true,
+   "use": "loop: cable tunnel, low moving air with a long echo. stereo",
+   "gain": 0.0,
+   "samples": [
+    384000
+   ]
+  },
+  {
+   "name": "amb_switch",
+   "files": [
+    "amb_switch.ogg"
+   ],
+   "loop": true,
+   "use": "loop: network switch, relays and quiet link chirps in the key. stereo",
+   "gain": 0.0,
+   "samples": [
+    384000
+   ]
+  },
+  {
+   "name": "amb_rack",
+   "files": [
+    "amb_rack.ogg"
+   ],
+   "loop": true,
+   "use": "loop: server rack, a wall of fans that beat slowly. stereo",
+   "gain": 0.0,
+   "samples": [
+    384000
+   ]
+  },
+  {
+   "name": "ui_move",
+   "files": [
+    "ui_move_1.mp3",
+    "ui_move_2.mp3",
+    "ui_move_3.mp3",
+    "ui_move_4.mp3",
+    "ui_move_5.mp3",
+    "ui_move_6.mp3"
+   ],
+   "loop": false,
+   "use": "menu: next or previous",
+   "gain": 0.0
+  },
+  {
+   "name": "ui_select",
+   "files": [
+    "ui_select_1.mp3",
+    "ui_select_2.mp3"
+   ],
+   "loop": false,
+   "use": "menu: confirm, the leap C to F",
+   "gain": 0.0
+  },
+  {
+   "name": "ui_back",
+   "files": [
+    "ui_back.mp3"
+   ],
+   "loop": false,
+   "use": "menu: back, the same step down",
+   "gain": 0.0
+  },
+  {
+   "name": "ui_locked",
+   "files": [
+    "ui_locked_1.mp3",
+    "ui_locked_2.mp3"
+   ],
+   "loop": false,
+   "use": "menu: locked vehicle, two dull knocks",
+   "gain": 0.0
+  },
+  {
+   "name": "unlock",
+   "files": [
+    "unlock.mp3"
+   ],
+   "loop": false,
+   "use": "new vehicle: lock opens, motif, wide chord. stereo",
+   "gain": 0.0
+  },
+  {
+   "name": "new_best",
+   "files": [
+    "new_best.mp3"
+   ],
+   "loop": false,
+   "use": "new best run: hit, motif run upwards, held chord, sparkle, a small crowd. stereo",
+   "gain": 0.0
+  },
+  {
+   "name": "medal",
+   "files": [
+    "medal_1.mp3",
+    "medal_2.mp3",
+    "medal_3.mp3"
+   ],
+   "loop": false,
+   "use": "medal lands: stamp and 1, 2 or 3 stacked notes (1 bronze, 2 silver, 3 gold). stereo",
+   "fixed": true,
+   "gain": 0.0
+  },
+  {
+   "name": "results_tally",
+   "files": [
+    "results_tally_1.mp3",
+    "results_tally_2.mp3",
+    "results_tally_3.mp3"
+   ],
+   "loop": false,
+   "use": "numbers counting up: one tick, raise its pitch as the number grows",
+   "gain": 0.0
+  },
+  {
+   "name": "tally_end",
+   "files": [
+    "tally_end.mp3"
+   ],
+   "loop": false,
+   "use": "counting is done: F and C together",
+   "gain": 0.0
+  },
+  {
+   "name": "letter_move",
+   "files": [
+    "letter_move_1.mp3",
+    "letter_move_2.mp3",
+    "letter_move_3.mp3",
+    "letter_move_4.mp3"
+   ],
+   "loop": false,
+   "use": "name entry: turn the letter wheel",
+   "gain": 0.0
+  },
+  {
+   "name": "letter_set",
+   "files": [
+    "letter_set_1.mp3",
+    "letter_set_2.mp3"
+   ],
+   "loop": false,
+   "use": "name entry: letter chosen",
+   "gain": 0.0
+  },
+  {
+   "name": "letter_done",
+   "files": [
+    "letter_done.mp3"
+   ],
+   "loop": false,
+   "use": "name entry finished: the whole motif",
+   "gain": 0.0
+  },
+  {
+   "name": "pause",
+   "files": [
+    "pause.mp3"
+   ],
+   "loop": false,
+   "use": "pause: everything sinks. stereo",
+   "gain": 0.0
+  },
+  {
+   "name": "resume",
+   "files": [
+    "resume.mp3"
+   ],
+   "loop": false,
+   "use": "resume: and back up. stereo",
+   "gain": 0.0
+  },
+  {
+   "name": "radio",
+   "files": [
+    "radio_1.mp3",
+    "radio_2.mp3",
+    "radio_3.mp3"
+   ],
+   "loop": false,
+   "use": "radio opens for a warning line: squelch, two pips",
+   "gain": 0.0
+  }
+ ],
+ "mp3Pad": 12000,
+ "sampleRate": 48000
+}

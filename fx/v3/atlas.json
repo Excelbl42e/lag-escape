@@ -1,0 +1,102 @@
+{
+ "whoosh": {
+  "atlas": "atlas_a",
+  "x": 0.0,
+  "y": 0.0,
+  "w": 0.5,
+  "h": 0.5,
+  "cols": 4,
+  "rows": 4,
+  "frames": 16
+ },
+ "burst": {
+  "atlas": "atlas_a",
+  "x": 0.5,
+  "y": 0.0,
+  "w": 0.5,
+  "h": 0.5,
+  "cols": 4,
+  "rows": 4,
+  "frames": 16
+ },
+ "shock": {
+  "atlas": "atlas_a",
+  "x": 0.0,
+  "y": 0.5,
+  "w": 0.5,
+  "h": 0.5,
+  "cols": 4,
+  "rows": 4,
+  "frames": 16
+ },
+ "smash": {
+  "atlas": "atlas_a",
+  "x": 0.5,
+  "y": 0.5,
+  "w": 0.5,
+  "h": 0.5,
+  "cols": 4,
+  "rows": 4,
+  "frames": 16
+ },
+ "jet": {
+  "atlas": "atlas_b",
+  "x": 0.0,
+  "y": 0.0,
+  "w": 0.5,
+  "h": 0.5,
+  "cols": 4,
+  "rows": 4,
+  "frames": 16
+ },
+ "streaks": {
+  "atlas": "atlas_b",
+  "x": 0.5,
+  "y": 0.0,
+  "w": 0.5,
+  "h": 0.5,
+  "cols": 4,
+  "rows": 1,
+  "frames": 4
+ },
+ "tear": {
+  "atlas": "atlas_b",
+  "x": 0.0,
+  "y": 0.5,
+  "w": 0.5,
+  "h": 0.5,
+  "cols": 4,
+  "rows": 1,
+  "frames": 4
+ },
+ "trail": {
+  "atlas": "atlas_b",
+  "x": 0.5,
+  "y": 0.5,
+  "w": 0.125,
+  "h": 0.5,
+  "cols": 1,
+  "rows": 1,
+  "frames": 1
+ },
+ "bits": {
+  "atlas": "atlas_b",
+  "x": 0.625,
+  "y": 0.5,
+  "w": 0.25,
+  "h": 0.25,
+  "cols": 4,
+  "rows": 4,
+  "frames": 16
+ },
+ "skid": {
+  "atlas": "atlas_b",
+  "x": 0.875,
+  "y": 0.5,
+  "w": 0.125,
+  "h": 0.25,
+  "cols": 1,
+  "rows": 1,
+  "frames": 1
+ }
+}
