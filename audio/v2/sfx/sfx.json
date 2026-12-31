@@ -859,22 +859,12 @@
    "gain": 0.0
   },
   {
-   "name": "ui_locked",
-   "files": [
-    "ui_locked_1.mp3",
-    "ui_locked_2.mp3"
-   ],
-   "loop": false,
-   "use": "menu: locked vehicle, two dull knocks",
-   "gain": 0.0
-  },
-  {
    "name": "unlock",
    "files": [
     "unlock.mp3"
    ],
    "loop": false,
-   "use": "new vehicle: lock opens, motif, wide chord. stereo",
+   "use": "the garage wakes up after the demo: motif, wide chord. stereo",
    "gain": 0.0
   },
   {
